@@ -366,6 +366,12 @@ footer {
     box-shadow: 6px 6px 14px 4px #0E1118;
 }
 
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #8b7cf6;
+    box-shadow: 0 10px 25px rgba(139, 124, 246, 0.25);
+}
+
 .cardImg {
     width: 260px;
     height: 140px;
